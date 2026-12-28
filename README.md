@@ -16,14 +16,14 @@
 <a id="english"></a>
 # Marketing Automation Scripts
 
-> Smart scripts to connect technology to Growth Marketing (Paid Traffic).
+> Smart scripts to connect technology to Growth Marketing (Paid Media).
 
 Data intelligence is the core of **TAVARDT**. This repository centralizes automated scripts used to optimize campaigns on Google Ads, Meta Ads, and API integrations.
 
 ## 🚀 Available Scripts
 
 ### 1. `google-ads/pause-on-404.js`
-**Problem:** Advertisers lose thousands of dollars sending paid traffic to Landing Pages that are down or return a 404 (Not Found) error.
+**Problem:** Advertisers lose thousands of dollars sending paid media to Landing Pages that are down or return a 404 (Not Found) error.
 **Solution (The Script):** 
 Runs hourly at the Google Ads account level. It scans all final URLs of active ads. If the URL returns an HTTP 404 or 500 code, the script automatically **pauses the ad** and sends an alert.
 
