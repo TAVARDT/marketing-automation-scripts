@@ -5,8 +5,10 @@
 </p>
 
 <div align="center">
+  <p>Standardized Data Layer event patterns and JavaScript utilities for high-performance marketing analytics.</p>
   <p>
-[🇺🇸 English](#english) | [🇧🇷 Português](#português)
+    <a href="#english">🇺🇸 English</a> | 
+    <a href="#português">🇧🇷 Português</a>
   </p>
 </div>
 
